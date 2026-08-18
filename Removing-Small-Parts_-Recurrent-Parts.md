@@ -1,3 +1,5 @@
+[Increasing Node Space]()
+
 # Now we want to remove some parts of a Frame
 
 <img width="1610" height="778" alt="image" src="https://github.com/user-attachments/assets/a67154ab-6dc8-4cd2-b62e-e2e55306570a" />
