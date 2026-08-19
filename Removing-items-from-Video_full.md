@@ -147,3 +147,4 @@ Merge2 white output → MediaOut1 yellow input
 <img width="1844" height="160" alt="image" src="https://github.com/user-attachments/assets/dc513913-44a1-4f67-9fc6-69b6033fd971" />
 <img width="2880" height="1722" alt="image" src="https://github.com/user-attachments/assets/c5303ed3-ee3d-4ca1-b208-6420539fdabc" />
 <img width="1960" height="218" alt="image" src="https://github.com/user-attachments/assets/7ce632c8-a590-4b2a-a934-0b7d6ca06f1e" />
+<img width="2010" height="816" alt="image" src="https://github.com/user-attachments/assets/a7df6e13-2d6d-4d46-a6ce-418e81435d40" />
