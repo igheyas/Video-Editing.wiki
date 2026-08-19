@@ -149,4 +149,12 @@ Merge2 white output → MediaOut1 yellow input
 <img width="1960" height="218" alt="image" src="https://github.com/user-attachments/assets/7ce632c8-a590-4b2a-a934-0b7d6ca06f1e" />
 <img width="2010" height="816" alt="image" src="https://github.com/user-attachments/assets/a7df6e13-2d6d-4d46-a6ce-418e81435d40" />
 
-# Problem: Green Rectangle on video
+# Problem: Green Rectangle on video : Start
+<img width="1434" height="1100" alt="image" src="https://github.com/user-attachments/assets/9055348e-73d2-47c7-8535-6a3402d9c554" />
+<img width="1978" height="712" alt="image" src="https://github.com/user-attachments/assets/c829ce17-7017-40fe-9d54-d6fb304461cd" />
+
+<img width="1920" height="428" alt="image" src="https://github.com/user-attachments/assets/635b7a18-912d-4793-b802-f5c8f906ada3" />
+
+
+# Problem: Green Rectangle on Video: End
+
