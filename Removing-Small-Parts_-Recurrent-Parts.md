@@ -1,4 +1,4 @@
-[Increasing Node Space]()
+[Increasing Node Space](https://github.com/igheyas/Video-Editing/wiki/Increasing-Node-Space)
 
 # Now we want to remove some parts of a Frame
 
