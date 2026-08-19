@@ -7,3 +7,6 @@ Welcome to the Video-Editing wiki!
 
 
 [Exporting DaVinci File](https://github.com/igheyas/Video-Editing/wiki/Exporting-mp4-from-Davinci)
+
+
+[Removing frames from beginning & End](https://github.com/igheyas/Video-Editing/wiki/Removing-frames-from-Video)
