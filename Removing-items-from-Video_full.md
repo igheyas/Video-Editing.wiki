@@ -120,4 +120,14 @@
 <img width="1940" height="936" alt="image" src="https://github.com/user-attachments/assets/4bae9768-2927-49c6-8ac4-dc7a5e529977" />
 <img width="1716" height="470" alt="image" src="https://github.com/user-attachments/assets/7337d37b-11e8-4a5f-a446-c635544d641c" />
 <img width="1840" height="104" alt="image" src="https://github.com/user-attachments/assets/d0c9fae0-dfdb-415b-ad85-f60197f6bdbe" />
+<img width="2862" height="1648" alt="image" src="https://github.com/user-attachments/assets/a753a238-0f6a-4c5a-be87-39b1072d74d3" />
+<img width="1882" height="422" alt="image" src="https://github.com/user-attachments/assets/2b556abb-7c15-4305-ae83-a379ce7da694" />
+<img width="2858" height="1520" alt="image" src="https://github.com/user-attachments/assets/da694c1a-b00b-4fd6-95bb-d1ae944facb3" />
+# Explanation: Start
+<img width="1506" height="502" alt="image" src="https://github.com/user-attachments/assets/298a13f3-405d-4b7d-ae9d-aadc11529e7c" />
+<img width="2010" height="976" alt="image" src="https://github.com/user-attachments/assets/3ce0258a-d8b3-4d3e-b998-a2b882f32a16" />
 
+## Just clicking on the connection, removed it
+<img width="1838" height="722" alt="image" src="https://github.com/user-attachments/assets/ec05f172-9445-4577-9058-abda2d8e86b2" />
+
+#Explanation: End
