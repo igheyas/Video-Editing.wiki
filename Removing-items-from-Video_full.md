@@ -134,3 +134,16 @@
 # Explanation: End
 <img width="1918" height="192" alt="image" src="https://github.com/user-attachments/assets/8fc14ac9-876c-4957-b06f-59e02eee6500" />
 <img width="1788" height="648" alt="image" src="https://github.com/user-attachments/assets/1773e08f-8aef-45b0-9be2-c409f7403d2d" />
+# Note on the point 7
+We did the following:
+Then you can connect:
+
+Merge2 white output → MediaOut1 yellow input
+# Note on the point 7
+<img width="1784" height="270" alt="image" src="https://github.com/user-attachments/assets/a8a13876-3c4f-41a9-b676-8cffb94dc330" />
+<img width="2864" height="1500" alt="image" src="https://github.com/user-attachments/assets/ed6a3a07-7223-4a4a-8433-10759b0518a1" />
+<img width="1846" height="122" alt="image" src="https://github.com/user-attachments/assets/a1d2bb67-d570-4660-acd3-04c58e9bbd12" />
+<img width="2828" height="1584" alt="image" src="https://github.com/user-attachments/assets/553d666e-b003-4d62-8e62-dabdffbb6399" />
+<img width="1844" height="160" alt="image" src="https://github.com/user-attachments/assets/dc513913-44a1-4f67-9fc6-69b6033fd971" />
+<img width="2880" height="1722" alt="image" src="https://github.com/user-attachments/assets/c5303ed3-ee3d-4ca1-b208-6420539fdabc" />
+<img width="1960" height="218" alt="image" src="https://github.com/user-attachments/assets/7ce632c8-a590-4b2a-a934-0b7d6ca06f1e" />
