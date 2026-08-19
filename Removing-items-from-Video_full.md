@@ -132,3 +132,5 @@
 <img width="1838" height="722" alt="image" src="https://github.com/user-attachments/assets/ec05f172-9445-4577-9058-abda2d8e86b2" />
 
 # Explanation: End
+<img width="1918" height="192" alt="image" src="https://github.com/user-attachments/assets/8fc14ac9-876c-4957-b06f-59e02eee6500" />
+<img width="1788" height="648" alt="image" src="https://github.com/user-attachments/assets/1773e08f-8aef-45b0-9be2-c409f7403d2d" />
