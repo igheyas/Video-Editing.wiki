@@ -1,4 +1,14 @@
 # Task: I want to remove first and last few frames from my MP4.
+<img width="2880" height="1712" alt="image" src="https://github.com/user-attachments/assets/d75fc79b-cd76-4bca-a8d4-52511499698c" />
+
+# Now Drag the MP4 from Left and drop it in the arrow Marked Timeline:
+<img width="2074" height="1234" alt="image" src="https://github.com/user-attachments/assets/01442565-ef47-4911-ad41-c6abaac9d499" />
+
+# After you doing the above it should look like this
+<img width="2880" height="1742" alt="image" src="https://github.com/user-attachments/assets/99167ac8-a3a5-48b2-935c-e1b0d7c5d363" />
+
+
+# Import video file in DaVinci: Import>Media>browsw and open the file
 
 <img width="2846" height="1760" alt="image" src="https://github.com/user-attachments/assets/104d76c4-dfa6-4b6e-bb44-c4350f457cb2" />
 
