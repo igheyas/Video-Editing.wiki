@@ -52,3 +52,16 @@
 <img width="560" height="870" alt="image" src="https://github.com/user-attachments/assets/f61c996b-72aa-411a-b94e-da9466746bfd" />
 <img width="1592" height="672" alt="image" src="https://github.com/user-attachments/assets/46296541-db40-490a-b00f-ccdf530885de" />
 <img width="1628" height="780" alt="image" src="https://github.com/user-attachments/assets/ab5acf40-bf8b-4ab3-8583-5a17fd869c7c" />
+<img width="1676" height="612" alt="image" src="https://github.com/user-attachments/assets/fce0f542-14fd-4ec7-a5cd-d1703e7e9906" />
+<img width="1862" height="1060" alt="image" src="https://github.com/user-attachments/assets/ceb37f89-c850-4d32-a587-76c086a58201" />
+<img width="1790" height="1016" alt="image" src="https://github.com/user-attachments/assets/20725531-4776-451a-a418-7be6e5dd7eb2" />
+
+[Note I clicked to 250 Hz first--it will show a round circle and will be fix there then click another point next it and drag it to the intended position.
+
+<img width="1790" height="1016" alt="image" src="https://github.com/user-attachments/assets/9c094da9-50db-4899-9394-7126950680c3" />
+
+<img width="1556" height="472" alt="image" src="https://github.com/user-attachments/assets/581189e2-852e-4d00-98fc-4e21be6dcda6" />
+
+[Note: In the following I clicked one point around 250 Hz and another around 400 Hz and then drag the middle point up]
+<img width="1792" height="1036" alt="image" src="https://github.com/user-attachments/assets/158943a4-b6bf-4dd9-841b-8381c80706ea" />
+<img width="1526" height="608" alt="image" src="https://github.com/user-attachments/assets/e09d7bcf-f5fa-4107-b00f-e83b8e6c00de" />
