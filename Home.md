@@ -12,3 +12,5 @@ Welcome to the Video-Editing wiki!
 [Removing frames from beginning & End](https://github.com/igheyas/Video-Editing/wiki/Removing-frames-from-Video)
 
 [Audio Modification--making sound scarier](https://github.com/igheyas/Video-Editing/wiki/Audio-Modification-Making-scary-sound)
+
+[Voice over in Clipchamp and Voice modification in audacity](https://github.com/igheyas/Video-Editing/wiki/Voice-Over)
