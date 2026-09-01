@@ -14,3 +14,48 @@
 
 ## Click to 'Detach Audio': that downloads the audio file at .m4a
 
+# Now Process Audio files in audacity
+
+## Step1: Open Audacity
+<img width="2876" height="1736" alt="image" src="https://github.com/user-attachments/assets/c4981850-a440-4328-9a50-1a7b075eae5b" />
+
+## Import Audio File: File>Import>Audio>browse the file
+<img width="2880" height="888" alt="image" src="https://github.com/user-attachments/assets/07cfb35f-68a5-4a28-86ac-881b4d08ea0a" />
+
+<img width="1688" height="534" alt="image" src="https://github.com/user-attachments/assets/64ea8f90-208a-4855-bb0f-7c0a5e303b76" />
+
+<img width="2718" height="880" alt="image" src="https://github.com/user-attachments/assets/a60a5ab4-5057-40a2-a9b7-c7ded6bfa2cb" />
+
+
+<img width="2676" height="594" alt="image" src="https://github.com/user-attachments/assets/aa26e809-38a5-4784-8396-c794a270d8a5" />
+
+<img width="704" height="294" alt="image" src="https://github.com/user-attachments/assets/85c33d97-c01a-4ba0-9ec6-8f22cf338500" />
+
+<img width="2640" height="768" alt="image" src="https://github.com/user-attachments/assets/1b5d462a-5a52-4f00-8810-20ac5b7e8789" />
+
+<img width="2668" height="698" alt="image" src="https://github.com/user-attachments/assets/af0c1119-81e6-4bce-abe3-e847143106bf" />
+<img width="2584" height="774" alt="image" src="https://github.com/user-attachments/assets/e6256459-0bd0-4d06-9576-0467d7d68b83" />
+<img width="2594" height="900" alt="image" src="https://github.com/user-attachments/assets/014165fb-858e-4bb4-b038-81bf001a43aa" />
+<img width="2634" height="706" alt="image" src="https://github.com/user-attachments/assets/12e2bee8-36e6-4cc0-be83-1ac96b856c5e" />
+<img width="2546" height="826" alt="image" src="https://github.com/user-attachments/assets/5f45eeeb-b312-42eb-a1a1-7a18e6d01364" />
+<img width="2750" height="1110" alt="image" src="https://github.com/user-attachments/assets/617bfd4b-2cfb-4562-9ed2-0eb063089f23" />
+<img width="2570" height="870" alt="image" src="https://github.com/user-attachments/assets/4b4e6c38-a1ce-4fb5-b168-d9cd52214105" />
+<img width="492" height="486" alt="image" src="https://github.com/user-attachments/assets/cb97b35d-ace9-4365-8c18-61a5bcd0d873" />
+<img width="2702" height="814" alt="image" src="https://github.com/user-attachments/assets/5eb8a393-cf98-4973-b5e6-c66a87711c8f" />
+<img width="1634" height="834" alt="image" src="https://github.com/user-attachments/assets/c074a10d-5043-42fa-a305-99b0c3491c4a" />
+<img width="2682" height="436" alt="image" src="https://github.com/user-attachments/assets/ea88f225-a9bb-4fcf-a460-7a8a53a23d04" />
+<img width="528" height="498" alt="image" src="https://github.com/user-attachments/assets/b7bee0de-6926-4463-b568-20f23e1266ab" />
+<img width="2844" height="640" alt="image" src="https://github.com/user-attachments/assets/860c9433-cf1d-4d85-93d4-94cd655368e8" />
+<img width="1768" height="916" alt="image" src="https://github.com/user-attachments/assets/258efd70-6046-44eb-bb8f-4173595a9c90" />
+<img width="2670" height="892" alt="image" src="https://github.com/user-attachments/assets/a7d6bf22-f99d-4cdd-81e7-fa8ed806a9bb" />
+<img width="2776" height="916" alt="image" src="https://github.com/user-attachments/assets/31a8c95a-800a-4c03-aa2f-dae1c6974fde" />
+<img width="2776" height="916" alt="image" src="https://github.com/user-attachments/assets/2eb1fec5-e16b-4f2f-a5f3-905879ec3fa6" />
+<img width="2144" height="1028" alt="image" src="https://github.com/user-attachments/assets/1f0147e5-a500-4ad9-88b2-7efc45e59098" />
+<img width="762" height="424" alt="image" src="https://github.com/user-attachments/assets/556e64b5-c304-4f4e-ba27-6677dc0da73b" />
+<img width="2742" height="1090" alt="image" src="https://github.com/user-attachments/assets/8b828e8b-883d-4347-b6db-52ae630b819a" />
+<img width="2488" height="716" alt="image" src="https://github.com/user-attachments/assets/4d18cdf5-adfc-4230-b944-1bb0b7dda416" />
+<img width="1728" height="672" alt="image" src="https://github.com/user-attachments/assets/f764f80c-e8cf-4d0c-933c-d4d09c4e7123" />
+<img width="2670" height="912" alt="image" src="https://github.com/user-attachments/assets/3cd3cd71-9ecb-45f5-af7e-c96e05d1a2c7" />
+<img width="724" height="316" alt="image" src="https://github.com/user-attachments/assets/ae1ac3d3-396b-4232-a5c2-9621f981cf2c" />
+<img width="2510" height="752" alt="image" src="https://github.com/user-attachments/assets/37e43ffc-defd-4da3-83c9-1d03fa484077" />
+<img width="2606" height="750" alt="image" src="https://github.com/user-attachments/assets/c99691a4-a4e3-46c4-9e8a-2d8fb011078b" />
