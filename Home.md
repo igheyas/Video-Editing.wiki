@@ -1,5 +1,7 @@
 Welcome to the Video-Editing wiki!
 
+[Video Editing for YouTube Course](https://github.com/igheyas/Video-Editing/wiki/Video-Editing-For-YouTube-course)
+
 [Removing small Parts](https://github.com/igheyas/Video-Editing/wiki/Removing-Small-Parts)
 
 
