@@ -78,3 +78,14 @@
 
 # Clipchamp: Replacing old audios in video files with new refined audios
 <img width="2638" height="628" alt="image" src="https://github.com/user-attachments/assets/c82195f8-137d-4082-a02c-12c20be32c7d" />
+
+## Step1: Import both refined audio file and and video clicking 'Import media'
+## Step2: Put video in the big viewer.
+## Step3: Then click to it to select it
+## Step4: On the right click 'audio' icon and the 'Detach the audio'
+## Step5: Then click to detach audio and delete it through 'delete' key on the keyboard
+## step6: Bring the refined audio just at the audio line.
+<img width="1908" height="632" alt="image" src="https://github.com/user-attachments/assets/bf4d79c1-d666-469c-b16a-abd78f0860ff" />
+<img width="2752" height="840" alt="image" src="https://github.com/user-attachments/assets/68834f67-8510-45af-8dea-f4f35ee05eab" />
+<img width="2598" height="700" alt="image" src="https://github.com/user-attachments/assets/a3fc73fa-55e0-4508-8850-a09e274bcbeb" />
+<img width="2176" height="1676" alt="image" src="https://github.com/user-attachments/assets/8d77b179-97f6-41a3-910d-33dbaa9bd6aa" />
