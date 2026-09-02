@@ -75,3 +75,6 @@
 <img width="2694" height="744" alt="image" src="https://github.com/user-attachments/assets/29aba02e-3dbc-4750-9d27-ef55b47fbeee" />
 <img width="2658" height="760" alt="image" src="https://github.com/user-attachments/assets/1933d48a-5151-40ce-82bb-7e8ba33ba182" />
 <img width="2564" height="806" alt="image" src="https://github.com/user-attachments/assets/a5809586-e838-4b04-833e-13702f699b03" />
+
+# Clipchamp: Replacing old audios in video files with new refined audios
+<img width="2638" height="628" alt="image" src="https://github.com/user-attachments/assets/c82195f8-137d-4082-a02c-12c20be32c7d" />
