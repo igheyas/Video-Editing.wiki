@@ -89,3 +89,15 @@
 <img width="2752" height="840" alt="image" src="https://github.com/user-attachments/assets/68834f67-8510-45af-8dea-f4f35ee05eab" />
 <img width="2598" height="700" alt="image" src="https://github.com/user-attachments/assets/a3fc73fa-55e0-4508-8850-a09e274bcbeb" />
 <img width="2176" height="1676" alt="image" src="https://github.com/user-attachments/assets/8d77b179-97f6-41a3-910d-33dbaa9bd6aa" />
+
+# DaVinci
+## Step1
+<img width="2736" height="870" alt="image" src="https://github.com/user-attachments/assets/8bd392ae-5629-4e76-ae57-5944ae25a4db" />
+<img width="2652" height="712" alt="image" src="https://github.com/user-attachments/assets/c106563d-1142-4653-8551-f9216b053b82" />
+<img width="2812" height="1670" alt="image" src="https://github.com/user-attachments/assets/7e71f05f-80dd-46fe-bf00-dfeabb266862" />
+
+## Step2
+<img width="2622" height="804" alt="image" src="https://github.com/user-attachments/assets/33eb8526-6f2e-441a-805e-44ffaf9a7894" />
+
+<img width="2554" height="752" alt="image" src="https://github.com/user-attachments/assets/13a75060-e942-4ec3-b4ee-9e38c836aca3" />
+<img width="2854" height="1632" alt="image" src="https://github.com/user-attachments/assets/bdb10006-a7e1-49b5-b3f3-d5ca6e21679f" />
