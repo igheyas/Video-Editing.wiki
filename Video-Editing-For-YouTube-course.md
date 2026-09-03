@@ -140,3 +140,41 @@
 ## Step 10
 <img width="2690" height="892" alt="image" src="https://github.com/user-attachments/assets/8f636b3e-a711-4840-acb1-4c51e64987a4" />
 <img width="2820" height="1652" alt="image" src="https://github.com/user-attachments/assets/65266c64-291b-413f-a450-cacfec09195f" />
+
+
+## Step11
+<img width="2722" height="748" alt="image" src="https://github.com/user-attachments/assets/cfe80b7f-2c6e-4253-80a3-4c758c51b020" />
+<img width="2656" height="734" alt="image" src="https://github.com/user-attachments/assets/bd85832e-7ea3-4505-bc5d-4c47d409ffee" />
+<img width="2450" height="466" alt="image" src="https://github.com/user-attachments/assets/4511a791-a61d-46e5-bd4e-ac6b17c17b07" />
+<img width="2608" height="748" alt="image" src="https://github.com/user-attachments/assets/fd4adb11-ed2f-4748-a17d-a366b058c8f8" />
+<img width="2706" height="962" alt="image" src="https://github.com/user-attachments/assets/1da377a0-fff2-4eb4-b500-af270782cabc" />
+<img width="1448" height="134" alt="image" src="https://github.com/user-attachments/assets/f98caaa4-d2ca-4b81-a0a9-1242fa195c43" />
+<img width="2758" height="920" alt="image" src="https://github.com/user-attachments/assets/af2fca9a-387e-4e92-aa8f-22b8c64c7793" />
+<img width="2650" height="210" alt="image" src="https://github.com/user-attachments/assets/f03bd47c-b224-46c6-ab97-7568b1b56aa5" />
+
+## Step 12:
+### I bring two clips one after another --try to make as close possible and the cut a small part from both frames at the joint
+
+<img width="2782" height="810" alt="image" src="https://github.com/user-attachments/assets/ae2038f6-bd6d-4091-b4b8-8b58ba657e65" />
+<img width="2700" height="716" alt="image" src="https://github.com/user-attachments/assets/93e6a43e-cd89-41b3-b116-630cfb7c2ce8" />
+
+## Step 13
+<img width="2690" height="700" alt="image" src="https://github.com/user-attachments/assets/327d5a77-de9c-4e3f-9bf8-14b08321f6a3" />
+<img width="1406" height="526" alt="image" src="https://github.com/user-attachments/assets/f2cfa1ed-2b0f-4c5d-a572-9cbc81e86b5d" />
+
+## Step 14
+<img width="2642" height="912" alt="image" src="https://github.com/user-attachments/assets/34897c4e-7c31-401b-a133-47dac14071bc" />
+<img width="1280" height="310" alt="image" src="https://github.com/user-attachments/assets/bea831bf-b74f-4d62-adf4-63b5667db49f" />
+<img width="2694" height="908" alt="image" src="https://github.com/user-attachments/assets/66df4753-98e0-408a-b6b6-5f028c34d369" />
+<img width="1518" height="344" alt="image" src="https://github.com/user-attachments/assets/87e2cbd1-2a15-4fe2-b7ea-c8cc21fdc859" />
+<img width="2754" height="722" alt="image" src="https://github.com/user-attachments/assets/c2811d7e-46a7-40e5-8a58-9c2313fcdd7e" />
+<img width="2696" height="950" alt="image" src="https://github.com/user-attachments/assets/51a46d33-d3a8-400f-86f2-8bcf42eeaaac" />
+<img width="2604
+<img width="2494" height="674" alt="image" src="https://github.com/user-attachments/assets/04f9bbee-1c2e-4c9f-b886-4404b77fa40f" />
+" height="502" alt="image" src="https://github.com/user-attachments/assets/9dcc80c1-2fa4-4f75-ab90-3bb5b01aa077" />
+<img width="2702" height="710" alt="image" src="https://github.com/user-attachments/assets/e0967504-ec1b-4209-bd5a-f1e63330156a" />
+<img width="2250" height="464" alt="image" src="https://github.com/user-attachments/assets/66e64d3d-af1f-4f76-8214-35365d25f110" />
+<img width="2552" height="1068" alt="image" src="https://github.com/user-attachments/assets/2673cf42-04b2-4229-b174-6e6321e87bb7" />
+<img width="2794" height="726" alt="image" src="https://github.com/user-attachments/assets/95de5bc3-66d2-4035-9a49-0a2ed100ff1f" />
+<img width="2788" height="918" alt="image" src="https://github.com/user-attachments/assets/b531a00c-2a68-4a07-86a4-143a93b84c82" />
+<img width="1604" height="798" alt="image" src="https://github.com/user-attachments/assets/1c8ea307-a1dc-4e88-91b9-19a1ceaa755d" />
