@@ -178,3 +178,10 @@
 <img width="2794" height="726" alt="image" src="https://github.com/user-attachments/assets/95de5bc3-66d2-4035-9a49-0a2ed100ff1f" />
 <img width="2788" height="918" alt="image" src="https://github.com/user-attachments/assets/b531a00c-2a68-4a07-86a4-143a93b84c82" />
 <img width="1604" height="798" alt="image" src="https://github.com/user-attachments/assets/1c8ea307-a1dc-4e88-91b9-19a1ceaa755d" />
+
+## Step 15
+<img width="2766" height="926" alt="image" src="https://github.com/user-attachments/assets/f9dc9b12-167e-4a24-aa3e-a4b373932532" />
+
+I did it trough workspace panel
+<img width="2832" height="1008" alt="image" src="https://github.com/user-attachments/assets/487e3909-31cf-4770-b34d-783db3d73445" />
+<img width="2578" height="496" alt="image" src="https://github.com/user-attachments/assets/48b4bfb3-67e4-4316-b71f-f9e698f9e87e" />
