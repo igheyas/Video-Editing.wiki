@@ -90,7 +90,7 @@
 <img width="2598" height="700" alt="image" src="https://github.com/user-attachments/assets/a3fc73fa-55e0-4508-8850-a09e274bcbeb" />
 <img width="2176" height="1676" alt="image" src="https://github.com/user-attachments/assets/8d77b179-97f6-41a3-910d-33dbaa9bd6aa" />
 
-# DaVinci
+# DaVinci: [Davinci Editing Part](https://github.com/igheyas/Video-Editing/wiki/Davinci)
 ## Step1
 <img width="2736" height="870" alt="image" src="https://github.com/user-attachments/assets/8bd392ae-5629-4e76-ae57-5944ae25a4db" />
 <img width="2652" height="712" alt="image" src="https://github.com/user-attachments/assets/c106563d-1142-4653-8551-f9216b053b82" />
@@ -185,3 +185,8 @@
 I did it trough workspace panel
 <img width="2832" height="1008" alt="image" src="https://github.com/user-attachments/assets/487e3909-31cf-4770-b34d-783db3d73445" />
 <img width="2578" height="496" alt="image" src="https://github.com/user-attachments/assets/48b4bfb3-67e4-4316-b71f-f9e698f9e87e" />
+<img width="2618" height="774" alt="image" src="https://github.com/user-attachments/assets/21a5f8ae-8d72-4e3e-8425-b23dff36d2a0" />
+<img width="2718" height="938" alt="image" src="https://github.com/user-attachments/assets/cbb120ec-51f4-4398-a64d-f8e0a1484603" />
+<img width="2724" height="798" alt="image" src="https://github.com/user-attachments/assets/8b665bab-c649-4fa1-883b-299084297bdd" />
+<img width="2752" height="982" alt="image" src="https://github.com/user-attachments/assets/4d3f46a1-11bf-4418-9e45-575d1af8c439" />
+<img width="2104" height="164" alt="image" src="https://github.com/user-attachments/assets/548dc0af-5d22-454b-b872-2cff3226f802" />
