@@ -1,5 +1,7 @@
 Welcome to the Video-Editing wiki!
 
+[Unwanted object Removal: Horror 2](https://github.com/igheyas/Video-Editing/wiki/Things-Removal%E2%80%90%E2%80%90Horror2)
+
 [Video Editing for YouTube Course](https://github.com/igheyas/Video-Editing/wiki/Video-Editing-For-YouTube-course)
 
 [Removing small Parts](https://github.com/igheyas/Video-Editing/wiki/Removing-Small-Parts)
