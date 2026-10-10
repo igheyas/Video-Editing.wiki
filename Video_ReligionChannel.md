@@ -1,3 +1,15 @@
 # Stage 1
 <img width="1618" height="376" alt="image" src="https://github.com/user-attachments/assets/7edcec15-4f3c-42b2-9689-defc41500581" />
 
+<img width="1660" height="638" alt="image" src="https://github.com/user-attachments/assets/a87532df-d685-437b-9a0c-94022d6338d2" />
+<img width="1714" height="602" alt="image" src="https://github.com/user-attachments/assets/3b2a21a8-07b1-4f1a-b375-fb0addc129b2" />
+<img width="1908" height="886" alt="image" src="https://github.com/user-attachments/assets/dede0dfd-7adf-4456-b0cd-35134775cbf7" />
+<img width="1854" height="730" alt="image" src="https://github.com/user-attachments/assets/54240d98-0605-4cad-aa03-51fa43b1ad5f" />
+<img width="1624" height="606" alt="image" src="https://github.com/user-attachments/assets/c9d331a2-4c65-4184-9c10-7600992d378b" />
+<img width="1804" height="718" alt="image" src="https://github.com/user-attachments/assets/4f69574c-1ba3-4038-ab3d-9ca36a5686fd" />
+<img width="1642" height="504" alt="image" src="https://github.com/user-attachments/assets/d9b48168-5632-4126-9654-e511ec2d71af" />
+
+# You can add pause clicking add pause after each sentence and adjusting pause
+<img width="1948" height="484" alt="image" src="https://github.com/user-attachments/assets/e5ce4633-d8e5-46d8-a145-1f0dc06e95ff" />
+<img width="1710" height="646" alt="image" src="https://github.com/user-attachments/assets/cb8e324f-0f88-4819-a809-a642b1316741" />
+<img width="1792" height="852" alt="image" src="https://github.com/user-attachments/assets/4ebf5d72-df20-4a3a-8031-a7a30bb074b7" />
