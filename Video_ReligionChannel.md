@@ -16,3 +16,5 @@
 <img width="2829" height="1226" alt="image" src="https://github.com/user-attachments/assets/1b36181a-edc6-42f8-a237-90298248b3d8" />
 
 # green bar=audio and blue bar video
+
+After putting audio, introduce one image at a time, then if you put your cursor at the image on timeline --you see a different icon--drag it to the level it should image based on the audio, then introduce the second image and do the same
