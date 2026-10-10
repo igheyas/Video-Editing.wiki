@@ -27,3 +27,6 @@ After putting audio, introduce one image at a time, then if you put your cursor 
 <img width="1020" height="358" alt="image" src="https://github.com/user-attachments/assets/1dab2b1a-77a3-4dc5-8a63-7ad16f106cd7" />
 <img width="2880" height="1706" alt="image" src="https://github.com/user-attachments/assets/14ac1c3a-23c9-44f6-b360-4a1163575745" />
 <img width="1246" height="422" alt="image" src="https://github.com/user-attachments/assets/b0e24b47-6f5c-4545-b88d-b754735a5871" />
+<img width="2880" height="1688" alt="image" src="https://github.com/user-attachments/assets/63fe1403-1db9-4378-b21a-cfaf79ff2eb8" />
+<img width="1728" height="578" alt="image" src="https://github.com/user-attachments/assets/2173b49c-7463-466d-8611-10d9f80bc93d" />
+<img width="2880" height="1724" alt="image" src="https://github.com/user-attachments/assets/241efcc8-8479-4878-a921-07a6c45e6911" />
