@@ -22,3 +22,5 @@ Welcome to the Video-Editing wiki!
 [Voice over in Clipchamp and Voice modification in audacity](https://github.com/igheyas/Video-Editing/wiki/Voice-Over)
 
 [Video Transition](https://github.com/igheyas/Video-Editing/wiki/Video-Transition)
+
+[Video for Religious Channel](https://github.com/igheyas/Video-Editing/wiki/Video_ReligionChannel)
