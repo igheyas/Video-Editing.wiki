@@ -13,3 +13,6 @@
 <img width="1948" height="484" alt="image" src="https://github.com/user-attachments/assets/e5ce4633-d8e5-46d8-a145-1f0dc06e95ff" />
 <img width="1710" height="646" alt="image" src="https://github.com/user-attachments/assets/cb8e324f-0f88-4819-a809-a642b1316741" />
 <img width="1792" height="852" alt="image" src="https://github.com/user-attachments/assets/4ebf5d72-df20-4a3a-8031-a7a30bb074b7" />
+<img width="2829" height="1226" alt="image" src="https://github.com/user-attachments/assets/1b36181a-edc6-42f8-a237-90298248b3d8" />
+
+# green bar=audio and blue bar video
