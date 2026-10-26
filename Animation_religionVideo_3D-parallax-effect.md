@@ -1,0 +1,33 @@
+# VoiceOver Chipmank: Brandon Multilingual
+# I've add voice over and sound signal to the fixed image and export and them imported to DaVinci
+<img width="2862" height="1698" alt="image" src="https://github.com/user-attachments/assets/168ca181-045a-4f50-b702-face2559016b" />
+<img width="1858" height="1100" alt="image" src="https://github.com/user-attachments/assets/1ea3012f-006c-4c08-957e-fe0ba2e21d9e" />
+<img width="2864" height="1668" alt="image" src="https://github.com/user-attachments/assets/874de8bc-11f8-437b-bf97-9d769992b6ec" />
+<img width="1786" height="1212" alt="image" src="https://github.com/user-attachments/assets/4c3d3f3c-236f-47f2-b9b1-d1944a946f6f" />
+<img width="1256" height="342" alt="image" src="https://github.com/user-attachments/assets/d93cd75f-8bc3-438f-8a8c-a54e39657fd5" />
+<img width="2388" height="704" alt="image" src="https://github.com/user-attachments/assets/f80f15b7-cba0-43da-b2ac-428cda327dcb" />
+<img width="1896" height="1066" alt="image" src="https://github.com/user-attachments/assets/d1c3e4d7-1fcc-4436-a515-f0176834c31a" />
+<img width="2062" height="604" alt="image" src="https://github.com/user-attachments/assets/7cb9a89a-fe00-4d98-8d6f-7fcb0c61ed07" />
+<img width="1782" height="1010" alt="image" src="https://github.com/user-attachments/assets/43a5897a-fbfc-4f50-bf51-d13189eeebc9" />
+<img width="1666" height="276" alt="image" src="https://github.com/user-attachments/assets/043ea4a7-e014-4363-b290-878aac24700e" />
+<img width="2058" height="614" alt="image" src="https://github.com/user-attachments/assets/7baed2c3-2151-40cc-8483-8eed294531f4" />
+<img width="1750" height="1022" alt="image" src="https://github.com/user-attachments/assets/a68d308b-ccfe-4e9f-b308-aa2113160fcc" />
+<img width="1476" height="384" alt="image" src="https://github.com/user-attachments/assets/9dc04dcb-956b-4912-a93f-2fbe5c25c690" />
+<img width="2084" height="1490" alt="image" src="https://github.com/user-attachments/assets/e1c29acd-2536-472c-b42b-ab52026d21dd" />
+<img width="1724" height="942" alt="image" src="https://github.com/user-attachments/assets/b0e9f664-6abb-456e-8b04-5e0ade37d42a" />
+<img width="1526" height="630" alt="image" src="https://github.com/user-attachments/assets/4bcb0a95-57b9-4e37-b8e0-3cd5c8cd7960" />
+<img width="1822" height="616" alt="image" src="https://github.com/user-attachments/assets/3ebc70d8-12a2-4a99-876e-998ce1143d24" />
+<img width="1474" height="590" alt="image" src="https://github.com/user-attachments/assets/ae7a795c-7b44-4696-80ba-b160bbb497f2" />
+<img width="1628" height="620" alt="image" src="https://github.com/user-attachments/assets/55663b84-a0a0-49a9-936f-b1afda62c1a1" />
+<img width="1598" height="510" alt="image" src="https://github.com/user-attachments/assets/e4b9de1e-3f5d-4385-954d-4cfc44de7062" />
+<img width="1754" height="736" alt="image" src="https://github.com/user-attachments/assets/9f32a639-94e8-42b5-b39d-e198dec48e64" />
+<img width="1706" height="802" alt="image" src="https://github.com/user-attachments/assets/0cc60051-f6e8-4877-9bf1-2130bef7ebf9" />
+<img width="1852" height="594" alt="image" src="https://github.com/user-attachments/assets/f767ae7e-12d5-422e-a877-297ee70c6fee" />
+<img width="1952" height="856" alt="image" src="https://github.com/user-attachments/assets/4024a5a1-42b7-4c28-ae6a-fee2167e644b" />
+<img width="2040" height="590" alt="image" src="https://github.com/user-attachments/assets/11b546c1-7a8f-4055-94b2-0db6ca26eecc" />
+<img width="1778" height="858" alt="image" src="https://github.com/user-attachments/assets/81bd814a-ef3a-43fd-b2f0-6b72aff3875b" />
+<img width="1670" height="372" alt="image" src="https://github.com/user-attachments/assets/959fc1ee-a29e-4f27-b5fd-76f0b9d43561" />
+<img width="1636" height="750" alt="image" src="https://github.com/user-attachments/assets/ed6445db-94ac-4157-9953-af5daaa1d4cd" />
+<img width="1666" height="792" alt="image" src="https://github.com/user-attachments/assets/18508091-20e2-4fa7-a9ac-e7af575899e8" />
+<img width="2074" height="1614" alt="image" src="https://github.com/user-attachments/assets/65c94d86-3643-4571-bdb0-9202960bd0d2" />
+<img width="1796" height="862" alt="image" src="https://github.com/user-attachments/assets/36f96114-46ec-421b-8201-bcb083640dd0" />
