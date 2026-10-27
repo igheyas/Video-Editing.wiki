@@ -24,3 +24,5 @@ Welcome to the Video-Editing wiki!
 [Video Transition](https://github.com/igheyas/Video-Editing/wiki/Video-Transition)
 
 [Video for Religious Channel](https://github.com/igheyas/Video-Editing/wiki/Video_ReligionChannel)
+
+[Horizontal Zooming](https://github.com/igheyas/Video-Editing/wiki/Horizontal-Zooming)
